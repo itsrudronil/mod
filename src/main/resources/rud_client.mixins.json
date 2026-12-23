@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.rudronil.rud.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "OptionInstanceAccessor",
+    "EntityRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
